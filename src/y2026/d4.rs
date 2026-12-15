@@ -171,6 +171,7 @@ mod tests {
 
         let code = BarCode::from_line("rrrbrrr");
         assert_eq!(4, code.part1_len());
+
         let code = BarCode::from_line("rrrbrrrbrrrb");
         assert_eq!(4, code.part1_len());
 
